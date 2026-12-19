@@ -156,12 +156,12 @@ const Footer = () => {
         <p>
   © 2026 COGNITIA. All rights reserved. | Built by{" "}
   <a
-    href="https://www.linkedin.com/in/kuldeep-chaudhary-55a830278/"
+    href="https://www.linkedin.com/in/adarsh-kumar-shrivastav-298540258/"
     target="_blank"
     rel="noopener noreferrer"
     className="text-green-400 hover:text-green-300 hover:underline transition-colors font-semibold"
   >
-    Kuldeep Chaudhary
+    Adarsh Kumar Shrivastav
   </a>
 </p>
         
